@@ -1,0 +1,101 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.contact-us {
+  background: rgba(17, 24, 39, 0.5);
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: $accent-gradient;
+  }
+  
+  &__headline {
+    text-align: center;
+    margin-bottom: $spacing-base;
+    
+    &::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: $accent-gradient;
+      margin: $spacing-lg auto $spacing-2xl auto;
+      border-radius: $border-radius-base;
+    }
+  }
+  
+  &__description {
+    text-align: center;
+    font-size: $font-size-lg;
+    color: $text-gray;
+    margin-bottom: $spacing-3xl;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    @include mobile-only {
+      font-size: $font-size-base;
+    }
+  }
+  
+  &__form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+    gap: $spacing-lg;
+  }
+  
+  &__label {
+    font-weight: $font-weight-medium;
+    color: $text-light;
+    margin-bottom: $spacing-xs;
+    display: block;
+    
+    .label--required {
+      color: $primary-color;
+      margin-left: 2px;
+    }
+  }
+  
+  &__input {
+    @include input-base;
+  }
+  
+  &__text-area {
+    @include input-base;
+    resize: vertical;
+    min-height: 120px;
+    font-family: inherit;
+  }
+  
+  &__message-description {
+    font-size: $font-size-sm;
+    color: $text-gray;
+    margin-top: -$spacing-base;
+    margin-bottom: $spacing-base;
+  }
+  
+  &__submit-btn {
+    justify-self: center;
+    padding: $spacing-base $spacing-3xl;
+    font-size: $font-size-lg;
+    margin-top: $spacing-lg;
+    
+    @include mobile-only {
+      padding: $spacing-sm $spacing-2xl;
+      font-size: $font-size-base;
+    }
+    
+    &:hover,
+    &:focus {
+      transform: translateY(-2px);
+      box-shadow: $shadow-purple;
+    }
+  }
+}

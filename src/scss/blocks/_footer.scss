@@ -1,0 +1,41 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.footer {
+  background: $dark-secondary;
+  border-top: 2px solid transparent;
+  background-image: linear-gradient($dark-secondary, $dark-secondary), $accent-gradient;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  padding: $spacing-xl 0;
+  text-align: center;
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100px;
+    height: 2px;
+    background: $accent-gradient;
+    transform: translateX(-50%);
+  }
+  
+  &__text {
+    @include container;
+    font-size: $font-size-base;
+    color: $text-gray;
+    font-weight: $font-weight-medium;
+    
+    &::before {
+      content: '⁙';
+      margin-right: $spacing-xs;
+    }
+    
+    &::after {
+      content: '⁙';
+      margin-left: $spacing-xs;
+    }
+  }
+}

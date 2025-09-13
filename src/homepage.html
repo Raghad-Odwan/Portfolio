@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raghad Mousleh | Portfolio</title>
+    <link rel="stylesheet" href="../dist/main.css" />
+</head>
+
+<body>
+    <!-- ****  Navigation  ****  -->
+    <header class="header">
+        <nav class="header__nav">
+            <div class="header__logo">Raghad </div>
+            <ul class="header__menu">
+                <li class="header__item"><a href="#about-me" class="header__link">About Me</a></li>
+                <li class="header__item"><a href="#latest-projects" class="header__link">Projects</a></li>
+                <li class="header__item"><a href="#resume" class="header__link">Resume</a></li>
+                <li class="header__item"><a href="#contact-us" class="header__link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <!-- ***** INTRO BANNER ***** -->
+        <section class="banner">
+            <div class="banner__content">
+                <img src="../images/profile.jpg" alt="Profile picture" class="banner__image" />
+                <div class="banner__text">
+                    <h1 class="banner__title">Raghad Mousleh</h1>
+
+                    <p class="banner__bio">
+                        Front-End Developer & Web Enthusiast passionate about building clean,
+                        modern, and responsive websites. Skilled in HTML, CSS, JavaScript, and
+                        exploring the world of Machine Learning.
+                    </p>
+                    <div class="banner__buttons">
+                        <a href="#latest-projects" class="button button--primary">View Projects</a>
+                        <a href="#contact-us" class="button button--secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--******  About  ********-->
+        <section>
+            <div id="about-me" class="container">
+                <div class="bio">
+                    <div class="bio__image-container">
+                        <img src="../images/bio.jpg" class="bio__image" width="650" height="650" alt="Profile Image">
+                    </div>
+                </div>
+            </div>
+            <div class="bio__content">
+                <h2 class="bio__headline">About Me</h2>
+                <p class="bio__description"> Hello! I'm Raghad Mousleh, a dedicated Front-End Developer with a keen eye
+                    for detail and a love for crafting user-friendly, responsive, and visually appealing web
+                    experiences.
+                    I enjoy combining creativity with logical problem-solving to deliver projects
+                    that not only look great but also perform efficiently. <br><br>
+                    My journey in tech started with HTML, CSS, and JavaScript, and expanded to
+                    exploring frameworks, APIs, and even dipping into Machine Learning.
+                    I’m constantly learning, experimenting, and pushing myself to grow as a developer.
+                    When I’m not coding, I enjoy discovering new design inspirations, exploring innovative tools,
+                    and working on personal projects that reflect my passion for technology.</p>
+                <div class="bio__content__ctas">
+                    <a class="primary-btn" href="#">Download Resume</a>
+                    <a class="secondary-btn" href="#">View Github </a>
+                </div>
+            </div>
+        </section>
+        <!-- **** LATEST PROJECTS **** -->
+        <section id="latest-projects" class="latest-projects">
+            <div class="container">
+                <h2 class="latest-projects__headline">Latest Projects</h2>
+                <div class="project-card">
+                    <a class="project-card__link" aria-label="go to project 1 detail page" href="#">
+                        <img src="../images/Journey Through Palestine.jpg" alt="Project 1" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Journey Through Palestine</h3>
+                            <p class="project-card__description">Explore the spirit of Palestine — from sacred landmarks
+                                to rich culture and timeless heritage</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a class="project-card__link" aria-label="go to project 2 detail page" href="#">
+                        <img src="../images/landing-page.jpg" alt="Project 2" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Global Business Landing Page</h3>
+                            <p class="project-card__description">A modern landing page showcasing innovation,
+                                development, and creativity for global business growth</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a class="project-card__link" aria-label="go to project 3 detail page" href="#">
+                        <img src="../images/card3-movie.jpg" alt="Project 3" class="project-card__image">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Movies Uncovered with Python</h3>
+                            <p class="project-card__description">Dive into movie data with Python — revealing hidden
+                                trends and insights behind the big screen</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="latest-projects__btn-container">
+                    <a class="primary-btn" href="#">See All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-us" class="contact-us">
+            <div class="container">
+                <h2 class="contact-us__headline">Contact Me</h2>
+                <p class="contact-us__description">If you wish to inquire about a potential job opportunity, fill out
+                    this form below and I will get back to you in a timely manner.</p>
+                <form action="submit" method="post" class="contact-us__form-container">
+                    <label for="name" class="contact-us__label">Name<span class="label--required">*</span></label>
+                    <input class="contact-us__input" type="text" id="name" name="name">
+                    <label for="name" class="contact-us__label">Email<span class="label--required">*</span></label>
+                    <input class="contact-us__input" type="email" id="name" name="name" required="">
+                    <label for="phone" class="contact-us__label">Phone Number<span
+                            class="label--required">*</span></label>
+                    <input class="contact-us__input" type="tel" id="phone" name="phone" required="">
+                    <label for="title" class="contact-us__label"
+                        aria-label="title is no more than 50 letters">Title</label>
+                    <input class="contact-us__input" type="text" id="title" name="title" required="">
+                    <label for="message" class="contact-us__label">Message <span
+                            class="label--required">*</span></label>
+                    <textarea id="message" class="contact-us__text-area" name="message"
+                        aria-describedby="message-description" resize="no"></textarea>
+                    <p id="message-description" class="contact-us__message-description">Max message is 250 words</p>
+                    <button type="submit" class="primary-btn contact-us__submit-btn">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- **** FOOTER ****-->
+    <footer class="footer">
+        <p class="footer__text">Raghad Mousleh &copy; 2025</p>
+    </footer>
+</body>
+
+</html>

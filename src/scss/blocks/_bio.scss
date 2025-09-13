@@ -1,0 +1,98 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.bio {
+  padding: $spacing-4xl 0;
+  position: relative;
+  
+  @include mobile-only {
+    padding: $spacing-3xl 0;
+  }
+  
+  &__image-container {
+    @include flex-center;
+    margin-bottom: $spacing-3xl;
+    
+    @include desktop-up {
+      float: left;
+      margin: 0 $spacing-3xl $spacing-xl 0;
+    }
+  }
+  
+  &__image {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: $border-radius-xl;
+    border: 3px solid transparent;
+    background: $accent-gradient;
+    padding: 3px;
+    transition: all $transition-base;
+    box-shadow: $shadow-lg;
+    
+    @include mobile-only {
+      width: 300px;
+      height: 300px;
+    }
+    
+    &:hover {
+      transform: scale(1.02) rotate(2deg);
+      box-shadow: $shadow-purple;
+    }
+  }
+  
+  &__content {
+    @include container;
+    text-align: center;
+    
+    @include desktop-up {
+      text-align: left;
+    }
+    
+    &__ctas {
+      @include flex-center;
+      gap: $spacing-lg;
+      flex-wrap: wrap;
+      margin-top: $spacing-2xl;
+      
+      @include desktop-up {
+        justify-content: flex-start;
+      }
+    }
+  }
+  
+  &__headline {
+    font-size: $font-size-3xl;
+    margin-bottom: $spacing-xl;
+    text-align: center;
+    
+    @include mobile-only {
+      font-size: $font-size-2xl;
+    }
+    
+    &::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: $accent-gradient;
+      margin: $spacing-lg auto;
+      border-radius: $border-radius-base;
+    }
+  }
+  
+  &__description {
+    font-size: $font-size-lg;
+    line-height: 1.8;
+    color: $text-gray;
+    margin-bottom: $spacing-2xl;
+    
+    @include mobile-only {
+      font-size: $font-size-base;
+    }
+    
+    @include desktop-up {
+      text-align: justify;
+    }
+  }
+}
